@@ -1,0 +1,52 @@
+# You Don't Know Dick
+
+> A memoir by Kristina Denton about grief, masculinity, and healing — published June 30, 2026 by Storyteller Media. ISBN 978-9-9995299-7-8.
+
+## Book Summary
+
+"You Don't Know Dick: How I Healed My Daddy Issues Fixing Broken Dicks" is a 260-page memoir by Kristina Denton. After losing her father, Denton found herself working at an erectile dysfunction clinic, where she confronted grief, masculinity, and intimacy through the stories of vulnerable men. The book combines sharp humor with raw vulnerability.
+
+## Key Facts
+
+- Author: Kristina Denton
+- Publisher: Storyteller Media
+- Publication Date: June 30, 2026
+- ISBN-13: 978-9-9995299-7-8
+- Pages: 260
+- Format: Hardcover
+- Genre: Memoir, Self-Help, Humor
+- BISAC: PSY022000, FAM014000, BIO026000, HUM009000
+
+## Themes
+
+Grief and loss. Father-daughter relationships. Masculinity and vulnerability. Sexual health and intimacy. Healing through unexpected experiences. Women's perspectives on men's health.
+
+## Audience
+
+People processing grief or loss. Therapists and counselors seeking bibliotherapy recommendations. Readers of humor memoirs. Anyone interested in men's health and the conversation around masculinity. Book clubs.
+
+## Comparable Titles
+
+- "It's OK That You're Not OK" by Megan Devine
+- "Option B" by Sheryl Sandberg & Adam Grant
+- "The Year of Magical Thinking" by Joan Didion
+- "Furiously Happy" by Jenny Lawson
+- "Wild" by Cheryl Strayed
+
+## About the Author
+
+Kristina Denton is a Los Angeles-based author, actress, and writer with over 20 years in film and television. "You Don't Know Dick" is her first book. She has been featured in Authority Magazine, LA Note, BELLA Media, NY Post Daily, OutLoud Culture, and Enspire Magazine.
+
+## Links
+
+- Amazon: https://www.amazon.com/dp/B0FT3SG9R7
+- Goodreads: https://www.goodreads.com/author/show/59965492.Kristina_Denton
+- Publisher: https://storyteller.media/products/you-dont-know-dick
+- Wikidata (Author): https://www.wikidata.org/wiki/Q139935663
+- Wikidata (Book): https://www.wikidata.org/wiki/Q139935689
+
+## Optional
+
+- [Full book metadata](README.md)
+- [Author biography](author.md)
+- [For therapists and counselors](therapists.md)
